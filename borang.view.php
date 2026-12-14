@@ -188,55 +188,6 @@
 
                     </form>
 
-                    <!-- PAPARAN KEPUTUSAN PERMOHONAN -->
-                    <?php if (!empty($data['nama']) && empty($errors)): ?>
-
-                        <hr class="my-4">
-
-                        <h4 class="mb-3">Keputusan Permohonan</h4>
-
-                        <div class="alert alert-success">
-                            Permohonan anda berjaya dihantar!
-                        </div>
-
-                        <div class="table-responsive">
-                            <table class="table table-bordered">
-                                <tr>
-                                    <th>Nama Penuh</th>
-                                    <td><?= htmlspecialchars($data['nama']) ?></td>
-                                </tr>
-
-                                <tr>
-                                    <th>No. Kad Pengenalan</th>
-                                    <td><?= htmlspecialchars($data['no_kp']) ?></td>
-                                </tr>
-
-                                <tr>
-                                    <th>No. Matrik</th>
-                                    <td><?= htmlspecialchars($data['no_matrik']) ?></td>
-                                </tr>
-
-                                <tr>
-                                    <th>E-mel</th>
-                                    <td><?= htmlspecialchars($data['emel']) ?></td>
-                                </tr>
-
-                                <tr>
-                                    <th>Jabatan</th>
-                                    <td>
-                                        <?= htmlspecialchars($senarai_jabatan[$data['jabatan']] ?? $data['jabatan']) ?>
-                                    </td>
-                                </tr>
-
-                                <tr>
-                                    <th>Blok Kamsis</th>
-                                    <td><?= htmlspecialchars($data['blok']) ?></td>
-                                </tr>
-                            </table>
-                        </div>
-
-                    <?php endif; ?>
-
                 </div>
             </div>
 
